@@ -1,2 +1,1 @@
-# Nik
-My repository
+# About me
